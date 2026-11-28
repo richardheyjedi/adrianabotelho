@@ -7,10 +7,10 @@ import { BotaoPreferenciasCookies } from '@/components/aviso-cookies';
 import { EventoMeta } from '@/components/meta-pixel';
 import { rastrear } from '@/lib/meta-pixel';
 
-const CHECKOUT_URL = 'https://pay.hotmart.com/K108586502D?off=hnf8443s';
+const CHECKOUT_URL = 'https://pay.hotmart.com/K108586502D?off=hnf8443s&checkoutMode=10';
 // Dados do produto enviados ao Meta Pixel.
 const PRODUTO = { content_name: 'Escolhi a proteína. E agora?', content_type: 'product', value: 47.9, currency: 'BRL' };
-// Parâmetros de origem do anúncio que seguem para a Hotmart junto com o off.
+// Parâmetros de origem do anúncio que seguem para a Hotmart junto com o off e o checkoutMode (checkout com o order bump).
 const PARAMETROS_ORIGEM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src'];
 
 function linkCheckout() {
