@@ -52,7 +52,7 @@ export function SiteHeader() {
     };
   }, [open]);
 
-  if (pathname.startsWith('/escolhi-a-proteina')) return null;
+  if (pathname.startsWith('/escolhi-a-proteina') || pathname.startsWith('/da-feira-ao-prato')) return null;
 
   return (
     <header ref={headerRef} className={`site-header ${open ? 'menu-aberto' : ''}`}>

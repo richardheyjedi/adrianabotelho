@@ -9,7 +9,7 @@ import { CRN, SOCIAL } from '@/content/site';
 
 export function SiteFooter() {
   const pathname = usePathname();
-  if (pathname.startsWith('/escolhi-a-proteina')) return null;
+  if (pathname.startsWith('/escolhi-a-proteina') || pathname.startsWith('/da-feira-ao-prato')) return null;
 
   return (
     <footer className="site-footer">
