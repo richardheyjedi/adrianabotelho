@@ -106,6 +106,13 @@
     .em-breve--active:hover .seta-botao { transform: translateX(4px); }
     a.feature-media { display: block; }
     .preco { margin: 14px 0 0 !important; color: var(--forest) !important; font-size: 22px !important; font-weight: 800; letter-spacing: -.01em; }
+    .produto { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 4px 18px; align-items: center; margin-top: 16px; padding: 18px; border: 1px solid rgba(95, 101, 86, .28); border-radius: 23px; background: var(--white); box-shadow: 0 9px 24px rgba(126, 131, 117, .06); text-align: left; }
+    .produto-capa { display: block; width: 96px; border-radius: 10px; box-shadow: 0 7px 16px rgba(126, 131, 117, .2); }
+    .produto-capa img { display: block; width: 100%; height: auto; aspect-ratio: 989 / 1400; border-radius: 10px; object-fit: cover; }
+    .produto h3 { margin: 0; color: var(--forest); font-family: var(--display); font-style: italic; font-size: 25px; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
+    .produto p { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .produto .preco { margin: 10px 0 0 !important; font-size: 19px !important; }
+    .produto .em-breve { grid-column: 1 / -1; margin-top: 14px; }
 
     .links { display: grid; gap: 11px; }
     .link { position: relative; display: flex; align-items: center; gap: 13px; min-height: 70px; overflow: hidden; padding: 11px 14px; border: 1px solid var(--line); border-radius: 18px; color: var(--ink); background: rgba(255, 255, 255, .82); text-decoration: none; box-shadow: 0 6px 16px rgba(126, 131, 117, .035); transition: transform .25s, border-color .25s, background .25s, box-shadow .25s; }
@@ -188,6 +195,11 @@
         <article class="destaque" data-tilt>
           <a class="feature-media" href="/escolhi-a-proteina?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=links" aria-label="Conhecer o Escolhi a proteína. E agora?"><picture><source srcset="/links/destaque-escolhi-a-proteina.webp" type="image/webp"><img src="/links/destaque-escolhi-a-proteina.jpeg" alt="Guarnições do mapa e Escolhi a proteína. E agora?" width="640" height="640" decoding="async" fetchpriority="high"></picture><div class="media-fallback" aria-hidden="true"><strong>AB</strong><span>comida de verdade</span></div></a>
           <div class="corpo"><h2>Escolhi a proteína. E agora?</h2><p>Três perguntas para escolher a hortaliça, acertar o preparo e finalizar o prato com o que você já tem em casa.</p><p class="preco">R$ 47,90</p><a class="em-breve em-breve--active" href="/escolhi-a-proteina?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=links">Quero o mapa de decisões<span class="seta-botao" aria-hidden="true">›</span></a></div>
+        </article>
+        <article class="produto">
+          <a class="produto-capa" href="/da-feira-ao-prato?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=links" aria-label="Conhecer o Da feira ao prato"><img src="/da-feira-ao-prato/capa-da-feira-ao-prato.webp" alt="Capa do guia Da feira ao prato" width="96" height="136" loading="lazy" decoding="async"></a>
+          <div><h3>Da feira ao prato</h3><p>Como escolher, higienizar e guardar as hortaliças da feira para que durem a semana inteira.</p><p class="preco">R$ 29,90</p></div>
+          <a class="em-breve em-breve--active" href="/da-feira-ao-prato?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=links">Quero aproveitar a feira inteira<span class="seta-botao" aria-hidden="true">›</span></a>
         </article>
       </section>
 
