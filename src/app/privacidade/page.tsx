@@ -9,7 +9,7 @@ export default function PrivacyPage() {
       <div className="estreito texto-corrido texto-legal">
         <p className="etiqueta">Transparência</p>
         <h1 className="titulo-grande">Política de privacidade</h1>
-        <p className="nota">Última atualização: novembro de 2026.</p>
+        <p className="nota">Última atualização: dezembro de 2026.</p>
 
         <p>Esta política explica quais dados pessoais este site coleta, para que eles servem e como você pode pedir para ver, corrigir ou apagar o que for seu. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).</p>
 
@@ -23,6 +23,7 @@ export default function PrivacyPage() {
           <li><strong>Formulário de contato:</strong> nome, e-mail, assunto e a mensagem que você escrever.</li>
           <li><strong>Dados técnicos de acesso:</strong> a empresa que hospeda o site registra automaticamente informações como endereço de IP, tipo de navegador e páginas acessadas, para manter o site funcionando e seguro.</li>
           <li><strong>Cookies de medição:</strong> só se você aceitar no aviso de cookies, o Meta Pixel registra as páginas visitadas e ações como abrir a página de vendas, iniciar uma compra ou pedir um material gratuito. Os detalhes estão na seção &quot;Cookies e o aviso de cookies&quot;, mais abaixo.</li>
+          <li><strong>Origem da visita:</strong> quando você chega à página de vendas do Escolhi a proteína por um anúncio, pela bio do Instagram ou por outro link identificado, o site guarda no seu navegador de onde você veio. Se você clicar no botão de compra, essa informação segue para a Hotmart junto com o pedido. Ela mostra qual link trouxe a visita e não inclui seu nome nem seu e-mail.</li>
         </ul>
 
         <h2>Para que os dados são usados</h2>
@@ -32,7 +33,7 @@ export default function PrivacyPage() {
           <li>Avisar sobre a abertura das inscrições do curso Comida Planejada, por e-mail e WhatsApp, para quem entrou na lista de espera.</li>
           <li>Medir as visitas ao site e o resultado dos anúncios no Facebook e no Instagram, para quem aceitou os cookies.</li>
         </ul>
-        <p>A base legal é o seu consentimento, dado ao marcar a caixa do formulário ou ao clicar em &quot;Aceitar&quot; no aviso de cookies. Você pode retirá-lo a qualquer momento.</p>
+        <p>A base legal é o seu consentimento, dado ao marcar a caixa do formulário ou ao clicar em &quot;Aceitar&quot; no aviso de cookies. Você pode retirá-lo a qualquer momento. No caso da origem da visita, a base legal é o legítimo interesse de saber quais anúncios e links geram vendas.</p>
 
         <h2>Com quem os dados são compartilhados</h2>
         <p>Os dados não são vendidos nem cedidos a terceiros para fins comerciais. Eles passam apenas pelos serviços que fazem o site funcionar:</p>
@@ -52,6 +53,7 @@ export default function PrivacyPage() {
           <li><strong>Se você aceitar:</strong> o Meta Pixel passa a registrar as páginas que você visita e ações como abrir a página de vendas, iniciar uma compra ou pedir um material gratuito. Isso me ajuda a saber quais anúncios funcionam.</li>
           <li><strong>Se você recusar:</strong> nenhuma informação de navegação é enviada à Meta.</li>
         </ul>
+        <p>A origem da visita fica guardada no seu navegador até você recusar os cookies ou limpar os dados dele. Se você recusar, ela é apagada e não volta a ser guardada. Nesse caso, a origem só segue para a Hotmart se estiver no link que você usou naquela visita.</p>
         <p>A sua escolha fica guardada no seu navegador, para a faixa não aparecer a cada página. Para mudar de ideia, clique em &quot;Preferências de cookies&quot;, no rodapé de qualquer página, ou aqui: <BotaoPreferenciasCookies />. Se você limpar os dados do navegador, a faixa aparece de novo na próxima visita.</p>
         <p>A compra dos produtos pagos acontece na página da Hotmart, que tem o próprio aviso e a própria política de cookies.</p>
 
