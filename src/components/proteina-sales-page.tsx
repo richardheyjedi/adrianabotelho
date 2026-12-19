@@ -6,20 +6,11 @@ import copy from '@/content/escolhi-proteina-copy.json';
 import { BotaoPreferenciasCookies } from '@/components/aviso-cookies';
 import { EventoMeta } from '@/components/meta-pixel';
 import { rastrear } from '@/lib/meta-pixel';
+import { guardarOrigem, linkComOrigem } from '@/lib/origem-visita';
 
 const CHECKOUT_URL = 'https://pay.hotmart.com/K108586502D?off=hnf8443s&checkoutMode=10&split=1';
 // Dados do produto enviados ao Meta Pixel.
 const PRODUTO = { content_name: 'Escolhi a proteína. E agora?', content_type: 'product', value: 47.9, currency: 'BRL' };
-// Parâmetros de origem do anúncio que seguem para a Hotmart junto com o off e o checkoutMode (checkout com o order bump).
-const PARAMETROS_ORIGEM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src'];
-
-function linkCheckout() {
-  const destino = new URL(CHECKOUT_URL);
-  const atual = new URLSearchParams(window.location.search);
-  PARAMETROS_ORIGEM.forEach((nome) => { const valor = atual.get(nome); if (valor) destino.searchParams.set(nome, valor); });
-  return destino.toString();
-}
-
 const ASSETS = {
   laptop: '/escolhi-a-proteina/mapa-tela-computador.webp',
   tablet: '/escolhi-a-proteina/capa-ebook.webp',
@@ -40,7 +31,7 @@ function Rich({ text }: { text: string }) {
 function CTA({ checkout = false }: { checkout?: boolean }) {
   const handleClick = () => {
     if (checkout) {
-      const destino = linkCheckout();
+      const destino = linkComOrigem(CHECKOUT_URL);
       // Com o evento enviado, espera um instante para ele sair antes de ir para a Hotmart (no máximo 300 ms).
       if (rastrear('InitiateCheckout', PRODUTO)) window.setTimeout(() => window.location.assign(destino), 150);
       else window.location.assign(destino);
@@ -102,6 +93,7 @@ function FAQ() {
 
 export function ProteinaSalesPage() {
   const methodIcons = [Map, ListChecks, ChefHat];
+  useEffect(guardarOrigem, []);
 
   return <div className="sales-page">
     <section className="hero" data-section="1"><div className="page-container"><p className="product-logo">{value(1, 'Logotipo')}</p><h1>{value(1, 'Headline')}</h1><p className="hero-subtitle">{value(1, 'Subheadline')}</p><DeviceMockups eager /><CTA checkout /><p className="microcopy">{value(1, 'Linha abaixo do botão')}</p></div></section>

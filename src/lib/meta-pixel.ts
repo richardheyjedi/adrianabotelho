@@ -1,6 +1,8 @@
 // Meta Pixel com consentimento. Nenhum evento sai do navegador antes de a pessoa clicar em "Aceitar".
 // A mesma chave de consentimento é lida pela página estática /links (public/links/index.html).
 
+import { CHAVE_ORIGEM } from '@/lib/chaves-navegador';
+
 export const PIXEL_ID = '883802537311231';
 export const CHAVE_CONSENTIMENTO = 'ab-cookies';
 export const EVENTO_ABRIR_PREFERENCIAS = 'ab-abrir-preferencias-cookies';
@@ -77,6 +79,11 @@ export function recusarCookies() {
   gravarEscolha('recusado');
   window.fbq?.('consent', 'revoke');
   window.__abEventosPendentes = [];
+  try {
+    window.localStorage.removeItem(CHAVE_ORIGEM);
+  } catch {
+    // Navegador sem acesso ao armazenamento: não há origem guardada.
+  }
   // Apaga o cookie que o pixel cria, caso a pessoa tenha aceitado antes.
   const dominio = window.location.hostname.replace(/^www\./, '');
   document.cookie = '_fbp=; Max-Age=0; path=/';
